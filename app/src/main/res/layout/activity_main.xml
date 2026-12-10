@@ -1,161 +1,168 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="24dp">
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:labelFor="@+id/editTextNom"
-        android:orientation="horizontal"
-        android:text="Formulaire" />
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:labelFor="@+id/editTextNom"
-        android:text="Nom" />
-
-    <EditText
-        android:id="@+id/editTextNom"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Saisir le nom"
-        android:inputType="textPersonName" />
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:labelFor="@+id/editTextPrenom"
-        android:text="Post-nom" />
-
-    <EditText
-        android:id="@+id/editTextPrenom"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Saisir le post-nom"
-        android:inputType="textPersonName" />
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:labelFor="@+id/editTextPrenom"
-        android:text="Prénom" />
-
-    <EditText
-        android:id="@+id/editTextPrenom"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Saisir le prénom"
-        android:inputType="textPersonName" />
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:labelFor="@+id/editTextPrenom"
-        android:text="Email" />
-
-    <EditText
-        android:id="@+id/editTextPrenom"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Saisir l'email"
-        android:inputType="textPersonName" />
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:labelFor="@+id/editTextPrenom"
-        android:text="Adresse" />
-
-    <EditText
-        android:id="@+id/editTextPrenom"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Saisir l'adresse"
-        android:inputType="textPersonName" />
-    
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:labelFor="@+id/editTextPrenom"
-        android:text="Num de tél" />
-
-    <EditText
-        android:id="@+id/editTextPrenom"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Saisir le numéro de téléphone"
-        android:inputType="textPersonName" />
-        
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:labelFor="@+id/editTextPrenom"
-        android:text="Date de naissance" />
-
-    <EditText
-        android:id="@+id/editTextPrenom"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Saisir la date de naissance"
-        android:inputType="textPersonName" />
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:labelFor="@+id/editTextPrenom"
-        android:text="Age" />
-
-    <EditText
-        android:id="@+id/editTextPrenom"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Saisir l'age"
-        android:inputType="textPersonName" />
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:labelFor="@+id/editTextPrenom"
-        android:text="mot de passe" />
-
-    <EditText
-        android:id="@+id/editTextPrenom"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Saisir le mot de passe"
-        android:inputType="textPersonName" />
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:orientation="horizontal">
+        android:orientation="vertical"
+        android:padding="24dp">
 
-        <Button
-            android:id="@+id/buttonOk"
-            android:layout_width="0dp"
+        <TextView
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="Valider" />
+            android:text="Formulaire"
+            android:textSize="24sp"
+            android:textStyle="bold" />
 
-        <Button
-            android:id="@+id/buttonCancel"
-            android:layout_width="0dp"
+        <TextView
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="12dp"
-            android:layout_weight="1"
-            android:text="annuler" />
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/editTextNom"
+            android:text="Nom" />
+
+        <EditText
+            android:id="@+id/editTextNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Saisir le nom"
+            android:inputType="textPersonName" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/editTextPostNom"
+            android:text="Post-nom" />
+
+        <EditText
+            android:id="@+id/editTextPostNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Saisir le post-nom"
+            android:inputType="textPersonName" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/editTextPrenom"
+            android:text="Prénom" />
+
+        <EditText
+            android:id="@+id/editTextPrenom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Saisir le prénom"
+            android:inputType="textPersonName" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/editTextEmail"
+            android:text="Email" />
+
+        <EditText
+            android:id="@+id/editTextEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Saisir l'email"
+            android:inputType="textEmailAddress" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/editTextAdresse"
+            android:text="Adresse" />
+
+        <EditText
+            android:id="@+id/editTextAdresse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Saisir l'adresse"
+            android:inputType="textPostalAddress" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/editTextTelephone"
+            android:text="Numéro de téléphone" />
+
+        <EditText
+            android:id="@+id/editTextTelephone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Saisir le numéro de téléphone"
+            android:inputType="phone" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/editTextDateNaissance"
+            android:text="Date de naissance" />
+
+        <EditText
+            android:id="@+id/editTextDateNaissance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Saisir la date de naissance"
+            android:inputType="date" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/editTextAge"
+            android:text="Âge" />
+
+        <EditText
+            android:id="@+id/editTextAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Saisir l'âge"
+            android:inputType="number" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@+id/editTextMotDePasse"
+            android:text="Mot de passe" />
+
+        <EditText
+            android:id="@+id/editTextMotDePasse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Saisir le mot de passe"
+            android:inputType="textPassword" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/buttonOk"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Valider" />
+
+            <Button
+                android:id="@+id/buttonCancel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:text="Annuler" />
+        </LinearLayout>
     </LinearLayout>
-</LinearLayout>
+</ScrollView>

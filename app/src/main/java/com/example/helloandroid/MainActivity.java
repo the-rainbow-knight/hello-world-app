@@ -2,19 +2,13 @@ package com.example.helloandroid;
 
 import android.app.Activity;
 import android.os.Bundle;
-import android.view.Gravity;
-import android.widget.TextView;
 import android.widget.Toast;
 
 public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        TextView tv = new TextView(this);
-        tv.setText("Hello World !");
-        tv.setTextSize(28);
-        tv.setGravity(Gravity.CENTER);
-        setContentView(tv);
+        setContentView(R.layout.activity_main);
     }
 
     @Override

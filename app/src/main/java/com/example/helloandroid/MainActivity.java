@@ -4,6 +4,7 @@ import android.app.Activity;
 import android.os.Bundle;
 import android.view.Gravity;
 import android.widget.TextView;
+import android.widget.Toast;
 
 public class MainActivity extends Activity {
     @Override
@@ -17,19 +18,20 @@ public class MainActivity extends Activity {
     }
 
     @Override
-        protected void onStop() 
-        {
-            super.onStop();
-            Toast t;
-            t = Toast.makeText(this, "onStop() called", Toast.LENGTH_SHORT);
-            t.show();
-            super.onRestart();
-            Toast t;
-            t = Toast.makeText(this, "onRestart() called", Toast.LENGTH_SHORT);
-            t.show();
-            super.onDestroy();
-            Toast t;
-            t = Toast.makeText(this, "onDestroy() called", Toast.LENGTH_SHORT);
-            t.show();
-        }
+    protected void onStop() {
+        super.onStop();
+        Toast.makeText(this, "onStop() called", Toast.LENGTH_SHORT).show();
+    }
+
+    @Override
+    protected void onRestart() {
+        super.onRestart();
+        Toast.makeText(this, "onRestart() called", Toast.LENGTH_SHORT).show();
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        Toast.makeText(this, "onDestroy() called", Toast.LENGTH_SHORT).show();
+    }
 }

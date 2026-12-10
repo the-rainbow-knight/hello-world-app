@@ -14,8 +14,9 @@ public class MainActivity extends Activity {
         tv.setTextSize(28);
         tv.setGravity(Gravity.CENTER);
         setContentView(tv);
+    }
 
-        @Override
+    @Override
         protected void onStop() 
         {
             super.onStop();
@@ -31,5 +32,4 @@ public class MainActivity extends Activity {
             t = Toast.makeText(this, "onDestroy() called", Toast.LENGTH_SHORT);
             t.show();
         }
-    }
 }

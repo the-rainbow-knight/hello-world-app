@@ -7,6 +7,13 @@
 
     <TextView
         android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:labelFor="@+id/editTextNom"
+        android:orientation="horizontal"
+        android:text="Formulaire" />
+
+    <TextView
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:labelFor="@+id/editTextNom"
         android:text="Nom" />
@@ -23,6 +30,20 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
         android:labelFor="@+id/editTextPrenom"
+        android:text="Post-nom" />
+
+    <EditText
+        android:id="@+id/editTextPrenom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir le post-nom"
+        android:inputType="textPersonName" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:labelFor="@+id/editTextPrenom"
         android:text="Prénom" />
 
     <EditText
@@ -30,6 +51,90 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Saisir le prénom"
+        android:inputType="textPersonName" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:labelFor="@+id/editTextPrenom"
+        android:text="Email" />
+
+    <EditText
+        android:id="@+id/editTextPrenom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir l'email"
+        android:inputType="textPersonName" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:labelFor="@+id/editTextPrenom"
+        android:text="Adresse" />
+
+    <EditText
+        android:id="@+id/editTextPrenom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir l'adresse"
+        android:inputType="textPersonName" />
+    
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:labelFor="@+id/editTextPrenom"
+        android:text="Num de tél" />
+
+    <EditText
+        android:id="@+id/editTextPrenom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir le numéro de téléphone"
+        android:inputType="textPersonName" />
+        
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:labelFor="@+id/editTextPrenom"
+        android:text="Date de naissance" />
+
+    <EditText
+        android:id="@+id/editTextPrenom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir la date de naissance"
+        android:inputType="textPersonName" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:labelFor="@+id/editTextPrenom"
+        android:text="Age" />
+
+    <EditText
+        android:id="@+id/editTextPrenom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir l'age"
+        android:inputType="textPersonName" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:labelFor="@+id/editTextPrenom"
+        android:text="mot de passe" />
+
+    <EditText
+        android:id="@+id/editTextPrenom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir le mot de passe"
         android:inputType="textPersonName" />
 
     <LinearLayout
@@ -43,7 +148,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="OK" />
+            android:text="Valider" />
 
         <Button
             android:id="@+id/buttonCancel"
@@ -51,6 +156,6 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="12dp"
             android:layout_weight="1"
-            android:text="Cancel" />
+            android:text="annuler" />
     </LinearLayout>
 </LinearLayout>

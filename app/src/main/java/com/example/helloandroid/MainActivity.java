@@ -22,6 +22,14 @@ public class MainActivity extends Activity {
             Toast t;
             t = Toast.makeText(this, "onStop() called", Toast.LENGTH_SHORT);
             t.show();
+            super.onRestart();
+            Toast t;
+            t = Toast.makeText(this, "onRestart() called", Toast.LENGTH_SHORT);
+            t.show();
+            super.onDestroy();
+            Toast t;
+            t = Toast.makeText(this, "onDestroy() called", Toast.LENGTH_SHORT);
+            t.show();
         }
     }
 }

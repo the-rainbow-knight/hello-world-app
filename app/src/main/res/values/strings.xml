@@ -1,0 +1,8 @@
+<resources>
+    <string-array name="valeurSpinnerBases">
+        <item>Binaire</item>
+        <item>Octal</item>
+        <item>Décimal</item>
+        <item>Hexadécimal</item>
+    </string-array>
+</resources>

@@ -64,45 +64,16 @@ public class MainActivity extends Activity {
     }
 
     private void convertirCelsiusToFahrenheit() {
-        Double celsius = lireValeur(mEditTextValeur_celcius);
-        if (celsius == null) {
-            return;
-        }
-
-        double fahrenheit = celsius * 9 / 5 + 32;
-        afficherResultat(mEditTextValeur_fahrenheit, fahrenheit);
+        String valeurCelsius = mEditTextValeur_celcius.getText().toString();
+        float valeurCelsiusFloat = Float.parseFloat(valeurCelsius);
+        float resultatFahrenheit = (valeurCelsiusFloat * 9 / 5) + 32;
+        mEditTextValeur_fahrenheit.setText("" + resultatFahrenheit);
     }
 
     private void convertirFahrenheitToCelsius() {
-        Double fahrenheit = lireValeur(mEditTextValeur_fahrenheit);
-        if (fahrenheit == null) {
-            return;
-        }
-
-        double celsius = (fahrenheit - 32) * 5 / 9;
-        afficherResultat(mEditTextValeur_celcius, celsius);
-    }
-
-    private Double lireValeur(EditText champ) {
-        String texte = champ.getText().toString().trim().replace(',', '.');
-        if (texte.isEmpty()) {
-            Toast.makeText(this, "Saisis une température à convertir.", Toast.LENGTH_SHORT).show();
-            return null;
-        }
-
-        try {
-            double valeur = Double.parseDouble(texte);
-            if (Double.isNaN(valeur) || Double.isInfinite(valeur)) {
-                throw new NumberFormatException();
-            }
-            return valeur;
-        } catch (NumberFormatException e) {
-            Toast.makeText(this, "La température saisie n'est pas valide.", Toast.LENGTH_SHORT).show();
-            return null;
-        }
-    }
-
-    private void afficherResultat(EditText champ, double valeur) {
-        champ.setText(String.format(Locale.getDefault(), "%.2f", valeur));
+        String valeurFahrenheit = mEditTextValeur_fahrenheit.getText().toString();
+        float valeurFahrenheitFloat = Float.parseFloat(valeurFahrenheit);
+        float resultatCelsius = (valeurFahrenheitFloat - 32) * 5 / 9;
+        mEditTextValeur_celcius.setText("" + resultatCelsius);
     }
 }

@@ -2,13 +2,18 @@ package com.example.helloandroid;
 
 import android.app.Activity;
 import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
 import android.widget.Toast;
 
 public class MainActivity extends Activity {
+    private Button mbuttonConvertir;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main2);
+        init();
     }
 
     @Override
@@ -29,21 +34,17 @@ public class MainActivity extends Activity {
         Toast.makeText(this, "onDestroy() called", Toast.LENGTH_SHORT).show();
     }
 
-    private Button mbuttonConvertir;
+    private void init() {
+        mbuttonConvertir = findViewById(R.id.button_convertir);
+        ecouteurs();
+    }
 
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main2);
-
-        mbuttonConvertir = findViewById(R.id.buttonConvertir);
+    private void ecouteurs() {
         mbuttonConvertir.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                // Code to execute when the button is clicked
                 Toast.makeText(MainActivity.this, "Button clicked!", Toast.LENGTH_SHORT).show();
             }
         });
     }
-    init();
 }

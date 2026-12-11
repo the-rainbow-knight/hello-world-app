@@ -7,12 +7,15 @@ import android.widget.Button;
 import android.widget.Toast;
 
 public class MainActivity extends Activity {
-    private Button mbuttonConvertir;
+    private EditText mEditTextValeur_celcius;
+    private EditText mEditTextValeur_fahrenheit;
+    private Button mbuttonConvertirC;
+    private Button mbuttonConvertirF;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main2);
+        setContentView(R.layout.activity_main3);
         init();
     }
 
@@ -35,16 +38,37 @@ public class MainActivity extends Activity {
     }
 
     private void init() {
-        mbuttonConvertir = findViewById(R.id.button_convertir);
+        mEditTextValeur_celcius = findViewById(R.id.editTextValeur_celcius);
+        mEditTextValeur_fahrenheit = findViewById(R.id.editTextValeur_fahrenheit);
+        mbuttonConvertirF = findViewById(R.id.buttonConvertir_F);
+        mbuttonConvertirC = findViewById(R.id.buttonConvertir_C);
         ecouteurs();
     }
 
     private void ecouteurs() {
-        mbuttonConvertir.setOnClickListener(new View.OnClickListener() {
+        mbuttonConvertirF.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Toast.makeText(MainActivity.this, "Button clicked!", Toast.LENGTH_SHORT).show();
+                Toast.makeText(MainActivity.this, "Button Convertir °F clicked!", Toast.LENGTH_SHORT).show();
+                convertirCelsiusToFahrenheit();
             }
         });
+        mbuttonConvertirC.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Toast.makeText(MainActivity.this, "Button Convertir °C clicked!", Toast.LENGTH_SHORT).show();
+                convertirFahrenheitToCelsius();
+            }
+        });
+    }
+
+    public void convertirCelsiusToFahrenheit() {
+        String valeurCelsius = mEditTextValeur_celcius.getText().toString();
+        Toast.makeText(MainActivity.this, "Valeur en °C: " + valeurCelsius, Toast.LENGTH_SHORT).show();
+    }
+
+    public void convertirFahrenheitToCelsius() {
+        String valeurFahrenheit = mEditTextValeur_fahrenheit.getText().toString();
+        Toast.makeText(MainActivity.this, "Valeur en °F: " + valeurFahrenheit, Toast.LENGTH_SHORT).show();
     }
 }

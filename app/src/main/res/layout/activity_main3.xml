@@ -35,7 +35,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="2"
             android:hint="Saisir la valeur en °C"
-            android:inputType="numberDecimal|numberSigned" />
+            android:inputType="numberDecimal|numberSigned|text" />
         <Button
             android:id="@+id/buttonConvertir_F"
             android:layout_width="wrap_content"

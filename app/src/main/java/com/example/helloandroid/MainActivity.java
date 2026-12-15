@@ -68,6 +68,7 @@ public class MainActivity extends Activity {
         float valeurCelsiusFloat = Float.parseFloat(valeurCelsius);
         float resultatFahrenheit = (valeurCelsiusFloat * 9 / 5) + 32;
         mEditTextValeur_fahrenheit.setText("" + resultatFahrenheit);
+        mEditTextValeur_fahrenheit.setText("");
     }
 
     private void convertirFahrenheitToCelsius() {
@@ -75,5 +76,6 @@ public class MainActivity extends Activity {
         float valeurFahrenheitFloat = Float.parseFloat(valeurFahrenheit);
         float resultatCelsius = (valeurFahrenheitFloat - 32) * 5 / 9;
         mEditTextValeur_celcius.setText("" + resultatCelsius);
+        mEditTextValeur_celcius.setText("");
     }
 }

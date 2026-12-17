@@ -19,6 +19,14 @@ public class FormActivity extends Activity {
         EditText editTextPostnom = findViewById(R.id.editTextPostnom);
         Button buttonEnvoyer = findViewById(R.id.buttonEnvoyer);
 
+        Bundle extras = getIntent().getExtras();
+        if (extras != null) {
+            String nom = extras.getString(App1Activity.EXTRA_NAME);
+            if (nom != null) {
+                editTextNom.setText(nom);
+            }
+        }
+
         buttonEnvoyer.setOnClickListener(view -> {
             String nom = editTextNom.getText().toString().trim();
             if (nom.isEmpty()) {

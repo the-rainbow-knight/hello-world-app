@@ -2,6 +2,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/screen_background"
     android:fillViewport="true">
 
     <LinearLayout
@@ -13,62 +14,84 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:gravity="center"
-            android:text="Formulaire"
-            android:textSize="24sp"
+            android:text="@string/form_title"
+            android:textColor="@color/brand_dark"
+            android:textSize="28sp"
             android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/form_subtitle"
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
+            android:layout_marginTop="28dp"
+            android:background="@drawable/card_background"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="20dp">
 
             <TextView
-                android:layout_width="0dp"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
+                android:text="@string/identity_section"
+                android:textColor="@color/brand_dark"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
                 android:labelFor="@+id/editTextNom"
-                android:text="Nom" />
+                android:text="@string/name_label"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
 
             <EditText
                 android:id="@+id/editTextNom"
-                android:layout_width="0dp"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_weight="2"
-                android:hint="Saisir le nom"
-                android:inputType="textPersonName" />
-        </LinearLayout>
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
+                android:hint="@string/enter_name"
+                android:inputType="textPersonName"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:textSize="16sp" />
 
             <TextView
-                android:layout_width="0dp"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
+                android:layout_marginTop="16dp"
                 android:labelFor="@+id/editTextPostnom"
-                android:text="Post-nom" />
+                android:text="@string/postname_label"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
 
             <EditText
                 android:id="@+id/editTextPostnom"
-                android:layout_width="0dp"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_weight="2"
-                android:hint="Saisir le Post-nom"
-                android:inputType="textPersonName" />
+                android:hint="@string/enter_postname"
+                android:inputType="textPersonName"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:textSize="16sp" />
         </LinearLayout>
 
         <Button
             android:id="@+id/buttonEnvoyer"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_gravity="center_horizontal"
-            android:layout_marginTop="24dp"
-            android:text="Envoyer" />
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/brand_primary"
+            android:minHeight="52dp"
+            android:text="@string/send"
+            android:textAllCaps="false"
+            android:textColor="@color/white" />
     </LinearLayout>
 </ScrollView>

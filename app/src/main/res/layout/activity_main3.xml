@@ -1,78 +1,128 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:gravity="center_horizontal"
-    android:orientation="vertical"
+    android:background="@color/screen_background"
+    android:fillViewport="true"
     tools:context=".MainActivity">
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Convertisseur"
-        android:gravity="center"
-        android:textSize="24sp"
-        android:textStyle="bold" />
-
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:gravity="center"
-        android:orientation="horizontal">
+        android:orientation="vertical"
+        android:padding="24dp">
 
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="0.9"
-            android:labelFor="@+id/editTextValeur_celcius"
-            android:text="Valeur en °C" />
-
-        <EditText
-            android:id="@+id/editTextValeur_celcius"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_weight="2"
-            android:hint="Saisir la valeur en °C"
-            android:inputType="numberDecimal|numberSigned|text" />
-        <Button
-            android:id="@+id/buttonConvertir_F"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:text="Convertir °F" />
-    </LinearLayout>
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:gravity="center"
-        android:orientation="horizontal">
+            android:text="@string/converter_title"
+            android:textColor="@color/brand_dark"
+            android:textSize="28sp"
+            android:textStyle="bold" />
 
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="0.9"
-            android:labelFor="@+id/editTextValeur_fahrenheit"
-            android:text="Valeur en °F" />
+            android:layout_marginTop="8dp"
+            android:text="@string/converter_subtitle"
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp" />
 
-        <EditText
-            android:id="@+id/editTextValeur_fahrenheit"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="2"
-            android:hint="Saisir la valeur en °F"
-            android:inputType="numberDecimal|numberSigned" />
-        <Button
-            android:id="@+id/buttonConvertir_C"
-            android:layout_width="wrap_content"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/card_background"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/celsius_to_fahrenheit"
+                android:textColor="@color/brand_dark"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:labelFor="@+id/editTextValeur_celcius"
+                android:text="@string/celsius_value"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/editTextValeur_celcius"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_celsius"
+                android:inputType="numberDecimal|numberSigned"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/buttonConvertir_F"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="@color/brand_primary"
+                android:minHeight="52dp"
+                android:text="@string/convert_to_fahrenheit"
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:text="Convertir °C" />
-            
+            android:layout_marginTop="16dp"
+            android:background="@drawable/card_background"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/fahrenheit_to_celsius"
+                android:textColor="@color/brand_dark"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:labelFor="@+id/editTextValeur_fahrenheit"
+                android:text="@string/fahrenheit_value"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/editTextValeur_fahrenheit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/enter_fahrenheit"
+                android:inputType="numberDecimal|numberSigned"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/buttonConvertir_C"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="@color/brand_primary"
+                android:minHeight="52dp"
+                android:text="@string/convert_to_celsius"
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+        </LinearLayout>
     </LinearLayout>
-    
-    
-</LinearLayout>
+</ScrollView>

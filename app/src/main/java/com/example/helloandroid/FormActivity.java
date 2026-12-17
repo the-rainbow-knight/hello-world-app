@@ -20,6 +20,11 @@ public class FormActivity extends Activity {
         Button buttonEnvoyer = findViewById(R.id.buttonEnvoyer);
 
         Bundle extras = getIntent().getExtras();
+        boolean hasSeekBarProgress = extras != null
+                && extras.containsKey(App1Activity.EXTRA_SEEKBAR_PROGRESS);
+        int seekBarProgress = hasSeekBarProgress
+                ? extras.getInt(App1Activity.EXTRA_SEEKBAR_PROGRESS)
+                : 0;
         if (extras != null) {
             String nom = extras.getString(App1Activity.EXTRA_NAME);
             if (nom != null) {
@@ -38,6 +43,9 @@ public class FormActivity extends Activity {
             Intent intent = new Intent(FormActivity.this, InfoActivity.class);
             intent.putExtra(EXTRA_NOM, nom);
             intent.putExtra(EXTRA_POSTNOM, editTextPostnom.getText().toString().trim());
+            if (hasSeekBarProgress) {
+                intent.putExtra(App1Activity.EXTRA_SEEKBAR_PROGRESS, seekBarProgress);
+            }
             startActivity(intent);
         });
     }

@@ -2,6 +2,7 @@ package com.example.helloandroid;
 
 import android.app.Activity;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -24,5 +25,12 @@ public class InfoActivity extends Activity {
 
         TextView textViewPostnom = findViewById(R.id.textViewPostnom);
         textViewPostnom.setText(postnom);
+
+        TextView textViewSeekBarValue = findViewById(R.id.textViewApp1SeekbarValue);
+        if (getIntent().hasExtra(App1Activity.EXTRA_SEEKBAR_PROGRESS)) {
+            int progress = getIntent().getIntExtra(App1Activity.EXTRA_SEEKBAR_PROGRESS, 0);
+            textViewSeekBarValue.setText(getString(R.string.app1_seekbar_result, progress));
+            textViewSeekBarValue.setVisibility(View.VISIBLE);
+        }
     }
 }

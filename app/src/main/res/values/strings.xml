@@ -53,6 +53,7 @@
     <string name="app1_confirmation_required">Cochez la case pour continuer</string>
     <string name="app1_welcome">Bienvenue, %1$s</string>
     <string name="app1_seekbar_label">Valeur du paramètre solution 2</string>
+    <string name="app1_seekbar_result">Valeur sélectionnée : %1$d</string>
     <string name="enter_temperature">Saisissez une température valide</string>
     <string name="invalid_temperature">La valeur saisie n’est pas valide</string>
     <string-array name="valeurSpinnerBases">
